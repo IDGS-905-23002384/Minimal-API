@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MinimaAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff04bebccefbbb3c2f0ed8e0161c5e3199b28b1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MinimaAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MinimaAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

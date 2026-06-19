@@ -140,3 +140,4 @@ C:\Users\mayra\source\repos\MinimaAPI\MinimaAPI\obj\Debug\net8.0\refint\MinimaAP
 C:\Users\mayra\source\repos\MinimaAPI\MinimaAPI\obj\Debug\net8.0\MinimaAPI.pdb
 C:\Users\mayra\source\repos\MinimaAPI\MinimaAPI\obj\Debug\net8.0\MinimaAPI.genruntimeconfig.cache
 C:\Users\mayra\source\repos\MinimaAPI\MinimaAPI\obj\Debug\net8.0\ref\MinimaAPI.dll
+C:\Users\mayra\source\repos\MinimaAPI\MinimaAPI\obj\Debug\net8.0\MinimaAPI.sourcelink.json
